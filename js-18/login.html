@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body>
+        <div
+            class="w-full h-screen flex items-center justify-center bg-gray-100"
+        >
+            <div class="p-[20px] rounded-[10px] bg-white shadow-xl">
+                <h1 class="text-center text-[24px]">Login</h1>
+                    <div class="flex flex-col gap-[12px] mb-[20px]">
+                        <label for="#">Username:</label>
+                        <input
+                            id="username"
+                            type="text"
+                            placeholder="username...."
+                            class="w-[300px] py-[8px] px-[24px] outline-none bg-[#ccc] rounded"
+                        />
+                    </div>
+                    <div class="flex flex-col gap-[12px] mb-[20px]">
+                        <label for="#">Password</label>
+                        <input
+                            id="password"
+                            type="password"
+                            placeholder="password...."
+                            class="w-[300px] py-[8px] px-[24px] outline-none bg-[#ccc] rounded"
+                        />
+                    </div>
+
+                    <div>
+                        <button
+                            id="btn"
+                            type="submit"
+                            class="w-full bg-[#166199] py-[8px] rounded text-white"
+                            onclick="onFinish()"
+                        >
+                            Kirish
+                        </button>
+                    </div>
+                
+            </div>
+        </div>
+        <script src="app.js"></script>
+    </body>
+</html>
